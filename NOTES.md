@@ -23,7 +23,18 @@ An optimal prompt includes
 ## frameworks for prompt Engineering
 
 + clarifying objective
+
+> We are compiling a comprehensive, yet easy-to-understand guide about World War II for high school students. 
+
+
 + Iterative Refinement
+
+Tell me about WW2
+In a detailed manner and structure please summarize all you know about WW2
+This is great. Please make sure that all the details are summarized further, as if i were to be preparing to give an elevator pitch about WW2
+
+> 电梯演讲（elevator pitch）的特点是：非常简短，抓住核心，能在30秒到2分钟内讲完，通常用来快速传达最重要的信息。
+
 + reverse engineering
 + Question-Answer
 + Instruction-based
@@ -32,7 +43,7 @@ An optimal prompt includes
 + Role-play
 + Feedback loop
 + Emotion-driven
-+ Hypothesis Testing
++ Hypothesis Testing(假设验证)
 + Comparative
 + Assumptive
 
